@@ -1,259 +1,87 @@
-# Hi 👋 I'm Nikhil Singh
-
 <div align="center">
 
-### MCA Student @ G.L. Bajaj | Full-Stack Developer | Founder @ Gorakhpur Web Studio
+<img src="assets/profile-banner.svg" alt="Nikhil Singh — MCA student and software developer" width="100%">
 
-![](https://komarev.com/ghpvc/?username=nikhil-zip\&color=blueviolet\&style=for-the-badge)
-[![Website](https://img.shields.io/badge/Website-Nikhil%20Portfolio-0A66C2?style=for-the-badge&logo=google-chrome)](https://nikhil-index.netlify.app/)
+<a href="https://nikhil-index.netlify.app/">Portfolio</a> · <a href="assets/resume_nikhil_specific.pdf">Resume</a> · <a href="mailto:nikhilsingh.zip@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/nikhil-zip/">LinkedIn</a>
+
+<img src="https://komarev.com/ghpvc/?username=nikhil-zip&label=PROFILE%20VIEWS&color=1677ff&style=flat" alt="Profile views">
 
 </div>
 
----
+<br>
 
-## 🚀 About Me
+## Hello, I’m Nikhil.
 
-🎓 MCA Student @ G.L. Bajaj
-💻 Full-Stack Developer
-🚀 Founder of Gorakhpur Web Studio
-🌱 Currently learning React.js and improving backend development
-📍 India
+I’m pursuing an **MCA at G.L. Bajaj Institute of Technology & Management**, after a bachelor’s background in **Mathematics and Computer Applications**. I build practical web software, with a growing focus on backend engineering, APIs, authentication, payments, and the details that make products useful in real workflows.
 
----
+I’m looking for **software development internship and placement opportunities** where I can contribute, learn from an engineering team, and keep shipping dependable software. Based in Gorakhpur, India.
 
-## 👨‍💻 What I Do
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=900&color=2583FF&center=true&vCenter=true&width=620&height=32&lines=Building+useful+web+software;Backend+%C2%B7+APIs+%C2%B7+full-stack+development;Open+to+software+internship+opportunities" alt="Building useful web software; backend, APIs and full-stack development; open to software internship opportunities"></p>
 
-I enjoy building practical technology solutions that solve real-world problems.
+<img src="assets/section-rule.svg" width="100%" alt="">
 
-I started with Arduino and embedded systems projects and later moved into full-stack web development and automation.
+## Selected work
 
-### Areas of Interest
+### Class Orbit · Education platform
+An education platform bringing core class workflows into one place, with role-based access, user verification, and paid services. Built around a Netlify client, Express REST API on Render, and MongoDB; includes JWT authentication, Razorpay payments, and Brevo email workflows.
 
-- Full-Stack Development
-- Backend Development
-- Software Engineering
-- Automation
+**[Open the platform](https://class-orbit.netlify.app/) · [View source](https://github.com/nikhil-zip/class-orbit)**
 
----
+### Pushpa Enterprises Billing · Client software
+Billing software for day-to-day invoice work, with invoice management and PDF generation, Supabase authentication, and Google Drive integration.
 
-## 🛠 Tech Stack
+**[Open the application](https://pushpa-enterprise.netlify.app/)**
 
-### Languages & Web Technologies
+### More shipped work
+- **[Exam Center Help](https://examcenterhelp.netlify.app/)** — student information and support workflows using Google Apps Script and Google Sheets. [Source](https://github.com/nikhil-zip/exam-center-help)
+- **[Maa Ladies Tailor](https://maaladiestailor.in)** — responsive storefront for a local business. [Source](https://github.com/nikhil-zip/gws-maaladies-tailor)
+- **[Gorakhpur Web Studio](https://gorakhpurwebstudio.in/)** — independent web studio building and maintaining practical websites for local businesses. [Source](https://github.com/nikhil-zip/gorakhpur-web-studio)
+- **[Shivansh Child Development](https://shivanshchilddevelopment.netlify.app/)** and **[Dr. Gopal Agarwal](https://drgopalagarwal.co.in/)** — responsive client websites.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+Earlier hands-on projects include an Arduino automatic plant watering system and a smart blind assistance stick using obstacle detection.
 
-### Backend Development
+<img src="assets/section-rule.svg" width="100%" alt="">
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+## Toolkit
 
-### Database
+<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,mongodb,git,github,postman,react&theme=light" alt="JavaScript, HTML, CSS, Node.js, Express, MongoDB, Git, GitHub, Postman and React"></a></p>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge\&logo=mongoose\&logoColor=white)
+Also worked with **JWT, Razorpay, Supabase, Google Apps Script, Forms and Sheets, Brevo, Google Drive, Render, and Netlify**. Currently strengthening React and backend development.
 
-### Tools
+<img src="assets/section-rule.svg" width="100%" alt="">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+## GitHub activity
 
-### Deployment
+<p align="center"><strong>ACTIVITY / 01</strong> &nbsp; Profile stats and language mix, generated from public GitHub data</p>
+<p align="center">
+<a href="https://github.com/nikhil-zip"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=nikhil-zip&show_icons=true&include_all_commits=true&hide_title=true&theme=transparent&border_color=303b50&title_color=1677ff&icon_color=1677ff&text_color=64748b" alt="GitHub stars, commits, pull requests, issues and contribution statistics"></a>
+<a href="https://github.com/nikhil-zip"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhil-zip&layout=compact&langs_count=6&theme=transparent&border_color=303b50&title_color=1677ff&text_color=64748b" alt="Most used programming languages across public repositories"></a>
+</p>
 
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)
+<p align="center"><strong>ACTIVITY / 02</strong> &nbsp; Contribution rhythm</p>
+<p align="center"><a href="https://github.com/nikhil-zip"><img width="49%" src="https://streak-stats.demolab.com?user=nikhil-zip&theme=transparent&hide_border=true&ring=1677ff&fire=1677ff&currStreakLabel=1677ff&sideLabels=64748b&dates=64748b" alt="Current and longest GitHub contribution streak and contribution days"></a></p>
+<p align="center"><a href="https://github.com/nikhil-zip"><img src="https://github-readme-activity-graph.vercel.app/graph?username=nikhil-zip&bg_color=00000000&color=64748b&line=1677ff&point=1677ff&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph"></a></p>
 
-### Automation
+<details>
+<summary>Milestones &amp; contribution map</summary>
+<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=nikhil-zip&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=4&rank=SSS,SS,S,AAA,AA,A" width="90%" alt="Selected GitHub profile trophies"></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikhil-mca-code/nikhil-mca-code/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikhil-mca-code/nikhil-mca-code/output/github-contribution-grid-snake.svg"><img alt="Animated snake following the GitHub contribution calendar" src="https://raw.githubusercontent.com/nikhil-mca-code/nikhil-mca-code/output/github-contribution-grid-snake.svg" width="100%"></picture>
+</details>
 
-![Brevo](https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge\&logo=mailboxdotorg\&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge\&logo=google\&logoColor=white)
-![Google Forms](https://img.shields.io/badge/Google_Forms-7248B9?style=for-the-badge\&logo=googleforms\&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge\&logo=googlesheets\&logoColor=white)
+<p align="center"><sub>Cards reflect public GitHub activity and can take time to refresh. If a widget is unavailable, the profile, repositories, and contribution calendar remain available on GitHub.</sub></p>
 
-### Payment Integration
+<img src="assets/section-rule.svg" width="100%" alt="">
 
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge\&logo=razorpay\&logoColor=white)
+## A little about how I work
 
----
+Mathematics trained me to look for structure in a problem. Building software taught me to start with the workflow a person needs, then connect the interface, API, data, and integrations into something they can use. I’ve taken that approach from education product features to client websites and billing software, including deployment and ongoing maintenance.
 
-# 🔥 Featured Projects
+I’ve also received first prizes at school and Mandal level in NCERT science exhibitions, and participated at state level.
 
-## 🎓 Class Orbit
+## Let’s connect
 
-### Full-Stack Education Platform
+Open to conversations about **MCA internships, junior software development roles, and practical product work**.
 
-**Tech Stack**
+<p align="center"><a href="mailto:nikhilsingh.zip@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/nikhil-zip/">LinkedIn</a> · <a href="https://github.com/nikhil-zip">GitHub</a> · <a href="https://nikhil-index.netlify.app/">Portfolio</a> · <a href="https://leetcode.com/u/nikhil-zip/">LeetCode</a> · <a href="https://www.hackerrank.com/profile/nikhil_zip">HackerRank</a></p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge\&logo=razorpay\&logoColor=white)
-![Brevo](https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge\&logo=mailboxdotorg\&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)
-
-
-### Features
-
-- Role-Based Authentication
-- Secure Payment Integration
-- REST API Architecture
-- Automated Workflows/Emails
-- Brevo Email API Integration
-- User Verification Workflows
-
-
-🔗 Live Demo:
-https://class-orbit.netlify.app/
-
-🔗 GitHub:
-https://github.com/nikhil-zip/class-orbit
-
----
-
-## 📋 Exam Center Help
-
-### Google Apps Script Automation Platform
-
-**Tech Stack**
-
-Google Apps Script • Google Forms • Google Sheets • JavaScript
-
-### Features
-
-- Workflow Automation
-- Data Collection
-- Record Management
-- Student Service Platform
-- Google Workspace Integration
-
-🔗 Live Demo:
-https://examcenterhelp.netlify.app/
-
----
-
-## 💼 Gorakhpur Web Studio
-
-Helping local businesses establish their digital presence through modern websites and web solutions.
-
-🔗 Website:
-https://gorakhpurwebstudio.in/
-
----
-# 🌐 Live Projects
-
-| Project                           | Technology                   | Live Link                                    |
-| --------------------------------- | ---------------------------- | -------------------------------------------- |
-| 🎓 Class Orbit                    | Node.js, Express.js, MongoDB | https://class-orbit.netlify.app              |
-| 👗 Maa Ladies Tailor              | Responsive Web Design        | https://maaladiestailor.in                   |
-| 📋 Exam Center Help               | Google Apps Script           | https://examcenterhelp.netlify.app           |
-| 🏥 Shivansh Child Development     | HTML, CSS, JavaScript        | https://shivanshchilddevelopment.netlify.app |
-| 👨‍⚕️ Dr. Gopal Agarwal Portfolio | HTML, CSS, JavaScript        | https://drgopalagarwal.co.in                 |
-| 💼 Gorakhpur Web Studio           | Business Website             | https://gorakhpurwebstudio.in                |
-
----
-
-# 📂 Additional Projects
-
-## 🌿 Automatic Plant Watering System
-
-Arduino-based smart irrigation system using soil moisture sensors and automated watering logic.
-
----
-
-## 🦯 Smart Blind Assistance Stick
-
-Assistive device using Arduino and obstacle detection sensors to improve mobility and safety.
-
----
-
-## 📖 How To Deal With Kids
-
-Author of an eBook focused on helping parents better understand child psychology and behavior.
-
-📚 Amazon Link:
-https://amzn.in/d/0j6DpKNp
-
----
-
-# 📊 GitHub Statistics
-
-![](https://github-readme-stats.vercel.app/api?username=nikhil-zip\&show_icons=true\&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=nikhil-zip\&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nikhil-zip\&layout=compact\&theme=tokyonight)
-
----
-
-# 🚀 Featured Repository
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=nikhil-zip\&repo=class-orbit\&theme=tokyonight)](https://github.com/nikhil-zip/class-orbit)
-
----
-
-# 🏆 Achievements
-
-🥇 First Prize — School Level Science Exhibition (NCERT)
-
-🥇 First Prize — Mandal Level Science Exhibition (NCERT)
-
-🏅 State Level Science Exhibition Participant
-
-💡 Participated in innovation and technology project presentations
-
----
-
-# 📚 Currently Learning
-
-![React](https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
-
-![Backend](https://img.shields.io/badge/Backend-Development-green?style=for-the-badge)
-
-![Software Engineering](https://img.shields.io/badge/Software-Engineering-blue?style=for-the-badge)
-
-![MCA](https://img.shields.io/badge/MCA-Student-orange?style=for-the-badge)
-
----
-
-# 🎯 Goals
-
-- Build production-grade full-stack applications
-- Contribute to open-source projects
-- Secure a software development internship
-- Build and ship useful products
-- Improve my software engineering skills
-
----
-
-# 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nikhil%20Singh-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/nikhil-zip/)
-
-[![Website](https://img.shields.io/badge/Website-Gorakhpur%20Web%20Studio-success?style=for-the-badge\&logo=google-chrome)](https://gorakhpurwebstudio.in/)
-
-[![Instagram](https://img.shields.io/badge/Instagram-@proxy.nikhil-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/proxy.nikhil/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-nikhil--zip-black?style=for-the-badge\&logo=github)](https://github.com/nikhil-zip)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-nikhil--zip-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)](https://leetcode.com/u/nikhil-zip/)
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-nikhil__zip-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)](https://www.hackerrank.com/profile/nikhil_zip)
-
-📧 Email: [nikhilsingh.zip@gmail.com](mailto:nikhilsingh.zip@gmail.com)
-
----
-
-# ⭐ Personal Philosophy
-
-> "Consistency, curiosity, and practical execution create real expertise."
-
----
-
-### Thanks for visiting my profile! 🚀
-
-If you like my work, feel free to connect, collaborate, or explore my projects.
-
+<p align="center"><sub>Consistency, curiosity, and practical execution create real expertise.</sub></p>

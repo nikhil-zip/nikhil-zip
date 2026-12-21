@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Decorative blue technical divider">
+  <path d="M0 12h492l10-8 10 16 10-16 10 8h156" fill="none" stroke="#1677ff" stroke-opacity=".58" stroke-width="1.5"/>
+  <circle cx="700" cy="12" r="3" fill="#1677ff"/><path d="M708 12h492" stroke="#7890ad" stroke-opacity=".25" stroke-dasharray="3 7"/>
+</svg>
