@@ -37,9 +37,14 @@ body:before {
     z-index: -1;
     content: "";
     pointer-events: none;
-    background: radial-gradient(ellipse at 78% 2%, rgba(36, 77, 136, .14), transparent 31%), radial-gradient(rgba(124, 184, 255, .09) .7px, transparent .9px), linear-gradient(90deg, transparent 0, transparent calc(50% - 580px), rgba(255, 255, 255, .018) calc(50% - 579px), transparent calc(50% - 578px));
-    background-size: auto, 22px 22px, auto;
-    opacity: .55;
+    background-image:
+        url("assets/patterns/portfolio-doodles.svg"),
+        radial-gradient(rgba(142, 190, 245, .19) .9px, transparent 1.3px),
+        linear-gradient(90deg, transparent 0, transparent calc(50% - 580px), rgba(143, 178, 221, .055) calc(50% - 579px), transparent calc(50% - 578px));
+    background-size: 700px 407px, 20px 20px, auto;
+    background-repeat: repeat, repeat, repeat;
+    background-position: 0 0, 0 0, 0 0;
+    opacity: .8;
 }
 
 a {
@@ -189,9 +194,9 @@ img {
     height: 300px;
     content: "";
     pointer-events: none;
-    opacity: .16;
-    background: linear-gradient(rgba(124, 184, 255, .18) 1px, transparent 1px), linear-gradient(90deg, rgba(124, 184, 255, .18) 1px, transparent 1px);
-    background-size: 27px 27px;
+    opacity: .72;
+    background: linear-gradient(rgba(133, 183, 242, .22) 1.2px, transparent 1.2px), linear-gradient(90deg, rgba(133, 183, 242, .22) 1.2px, transparent 1.2px);
+    background-size: 25px 25px;
     mask-image: radial-gradient(ellipse at 70% 42%, #000, transparent 69%)
 }
 
@@ -695,7 +700,11 @@ img {
 
 .about-section {
     padding: 122px 0 130px;
-    background: #0c111d;
+    background-color: #0c111d;
+    background-image: url("assets/patterns/portfolio-doodles.svg");
+    background-position: 270px 18px;
+    background-size: 700px 407px;
+    background-repeat: repeat;
     border-block: 1px solid rgba(255, 255, 255, .06)
 }
 
@@ -793,15 +802,23 @@ img {
     overflow: hidden;
     padding: 112px 0 126px;
     border-top: 1px solid rgba(255, 255, 255, .065);
-    background: radial-gradient(ellipse at 82% 48%, rgba(33, 78, 140, .12), transparent 42%), repeating-linear-gradient(0deg, transparent 0 47px, rgba(124, 184, 255, .025) 48px), #0b101b
+    background-color: #0b101b;
+    background-image: url("assets/patterns/portfolio-doodles.svg"), radial-gradient(ellipse at 82% 48%, rgba(53, 103, 164, .16), transparent 42%), repeating-linear-gradient(0deg, transparent 0 47px, rgba(139, 183, 235, .06) 48px);
+    background-size: 700px 407px, auto, auto;
+    background-position: 360px 38px, center, center;
+    background-repeat: repeat, no-repeat, repeat
 }
 
 .work-section {
-    background-image: radial-gradient(ellipse at 14% 33%, rgba(57, 139, 255, .045), transparent 30%), linear-gradient(90deg, transparent 0, transparent calc(50% + 390px), rgba(124, 184, 255, .025) calc(50% + 391px), transparent calc(50% + 392px))
+    background-image: radial-gradient(ellipse at 14% 33%, rgba(57, 139, 255, .09), transparent 30%), linear-gradient(90deg, transparent 0, transparent calc(50% + 390px), rgba(139, 183, 235, .07) calc(50% + 391px), transparent calc(50% + 392px));
+    background-size: auto, auto;
+    background-repeat: no-repeat, no-repeat
 }
 
 .contact-section {
-    background-image: radial-gradient(ellipse at 88% 16%, rgba(57, 139, 255, .07), transparent 27%), repeating-linear-gradient(0deg, transparent 0 55px, rgba(124, 184, 255, .018) 56px)
+    background-image: radial-gradient(ellipse at 88% 16%, rgba(57, 139, 255, .11), transparent 27%), repeating-linear-gradient(0deg, transparent 0 55px, rgba(139, 183, 235, .055) 56px);
+    background-size: auto, auto;
+    background-repeat: no-repeat, repeat
 }
 
 .game-section:after {
@@ -810,10 +827,10 @@ img {
     inset: 0;
     content: "";
     pointer-events: none;
-    background: radial-gradient(rgba(124, 184, 255, .12) .7px, transparent 1px);
-    background-size: 24px 24px;
+    background: radial-gradient(rgba(145, 194, 255, .2) 1px, transparent 1.5px);
+    background-size: 20px 20px;
     mask-image: linear-gradient(90deg, transparent, #000 72%);
-    opacity: .38;
+    opacity: .82;
     animation: pattern-drift 38s ease-in-out infinite alternate
 }
 
@@ -1964,6 +1981,10 @@ img {
 }
 
 @media(max-width:680px) {
+    body:before {
+        background-size: 620px 360px, 18px 18px, auto
+    }
+
     .hero-proof {
         gap: 10px;
         margin-top: 25px
