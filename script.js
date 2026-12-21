@@ -68,13 +68,13 @@ document.querySelectorAll('.detail-toggle').forEach((button) => {
 });
 
 const skillCopy = {
-  'Node.js': 'Server-side JavaScript is at the center of the products I build.',
-  'Express.js': 'I use Express to shape APIs and the routes that connect a product together.',
-  MongoDB: 'MongoDB is the database behind my Class Orbit work.',
-  'REST APIs': 'I build APIs that connect the interface, business logic, and data.',
-  'JWT authentication': 'Authentication and role-based access are part of my backend work.',
-  'HTML, CSS and JavaScript': 'The basics I use to build responsive, usable web interfaces.',
-  'Git and GitHub': 'My everyday tools for source control and sharing project code.',
+  'Node.js': 'Powers the Class Orbit backend and API workflows I have built.',
+  'Express.js': 'Used to implement Class Orbit routes for account access, verification, and product workflows.',
+  MongoDB: 'Stores application data for Class Orbit alongside its Express API.',
+  'REST APIs': 'I connect the Class Orbit web client with its deployed backend through API endpoints.',
+  'JWT authentication': 'Implemented authenticated access and role-aware flows in Class Orbit.',
+  'HTML, CSS and JavaScript': 'Used across responsive client sites and student-facing tools such as Exam Center Help.',
+  'Git and GitHub': 'Used to track project changes and publish source code for review.',
   'React.js (learning)': 'React is one of the technologies I am currently learning.',
 };
 const skillNote = document.querySelector('.skill-note');
@@ -385,7 +385,7 @@ function playProxySound(type) {
     if (!proxyAudio) proxyAudio = new AudioContextType();
     if (proxyAudio.state === 'suspended') {
       const resumeResult = proxyAudio.resume();
-      if (resumeResult && typeof resumeResult.catch === 'function') resumeResult.catch(() => {});
+      if (resumeResult && typeof resumeResult.catch === 'function') resumeResult.catch(() => { });
     }
     const oscillator = proxyAudio.createOscillator();
     const gain = proxyAudio.createGain();
