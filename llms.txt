@@ -1,40 +1,19 @@
-Nikhil Singh Portfolio
+# Nikhil Singh
 
-Canonical: https://nikhil-index.netlify.app/
-Description: Terminal-inspired portfolio for Nikhil Singh, a full-stack developer in Gorakhpur, India. The site highlights backend development, production web systems, selected projects, experience, education, and contact information.
+> Portfolio of Nikhil Singh, a full-stack developer and independent web builder based in Gorakhpur, Uttar Pradesh, India.
 
-Primary topics:
-- Full-stack development
-- Backend engineering
-- Node.js, Express, MongoDB
-- REST APIs
-- Responsive web design
-- Portfolio and client work
+Nikhil builds practical web products and client websites. His work includes Class Orbit, an education platform with role-based authentication, email verification, Razorpay payments, and REST APIs; websites for Maa Ladies Tailor and Gorakhpur Web Studio; Exam Center Help, a student-focused project; and Pushpa Enterprises Billing, client billing software with invoice management, PDF generation, Supabase authentication, and Google Drive integration.
 
-Key pages and assets:
-- Home: https://nikhil-index.netlify.app/
-- Resume: https://nikhil-index.netlify.app/assets/resume_nikhil_specific.pdf
-- GitHub: https://github.com/proxy.nikhil-code
-- LinkedIn: https://www.linkedin.com/in/nikhil-zip
-- Email: nikhilsingh.zip@gmail.com
+He holds a B.Sc. in Mathematics and Computer Applications from Mahatma Gandhi P. G. College, Gorakhpur, and is pursuing an MCA at G.L. Bajaj Institute of Technology & Management. His listed technologies include Node.js, Express.js, MongoDB, REST APIs, JWT authentication, HTML, CSS, and JavaScript. React.js is listed as a learning area.
 
-Featured work:
-- Class Orbit: https://class-orbit.netlify.app/
-- Maa Ladies Tailor: https://maaladiestailor.in/
-- Gorakhpur Web Studio: https://gorakhpurwebstudio.in/
-- Exam Center Help: https://examcenterhelp.netlify.app/
+## Public links
 
-Structured data on the site:
-- Person
-- ProfilePage
-- WebSite
-- CreativeWork
-- SoftwareApplication
-- ImageObject
-- FAQPage
-- BreadcrumbList
-
-Notes:
-- This site is static HTML, CSS, and Vanilla JavaScript.
-- Crawlable content is in the HTML document.
-- Social preview image: https://nikhil-index.netlify.app/og-image.png
+- [Portfolio](https://nikhil-index.netlify.app/)
+- [Resume](https://nikhil-index.netlify.app/assets/resume_nikhil_specific.pdf)
+- [GitHub](https://github.com/nikhil-zip)
+- [LinkedIn](https://www.linkedin.com/in/nikhil-zip)
+- [Email](mailto:nikhilsingh.zip@gmail.com)
+- [Class Orbit](https://class-orbit.netlify.app/)
+- [Maa Ladies Tailor](https://maaladiestailor.in/)
+- [Gorakhpur Web Studio](https://gorakhpurwebstudio.in/)
+- [Exam Center Help](https://examcenterhelp.netlify.app/)
