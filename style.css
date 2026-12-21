@@ -3,7 +3,7 @@
     --panel: #0e1422;
     --text: #eef1f7;
     --muted: #a0a9b9;
-    --quiet: #687487;
+    --quiet: #7b899d;
     --blue: #398bff;
     --blue-light: #7cb8ff;
     --line: #252d3b;
@@ -315,11 +315,12 @@ img {
 
 .button-blue {
     background: var(--blue);
-    color: #fff
+    color: #061326
 }
 
 .button-blue:hover {
-    background: #2379ef
+    background: #2379ef;
+    color: #061326
 }
 
 .text-link,
@@ -1507,15 +1508,6 @@ img {
     animation: none
 }
 
-.proxy-widget.is-curious .cat-head {
-    transform: rotate(-3deg)
-}
-
-.proxy-widget.is-surprised .cat-eye {
-    transform: scale(1.25);
-    animation: none
-}
-
 .proxy-widget.is-stretching .proxy-cat {
     animation: cat-stretch .75s ease-in-out
 }
@@ -1734,7 +1726,7 @@ img {
 
 .education-note>span {
     font-size: 8px;
-    color: #657287
+    color: #7f8da2
 }
 
 .education-note p {
@@ -1843,7 +1835,7 @@ img {
 }
 
 .contact-bottom>span {
-    color: #677488;
+    color: #8290a4;
     font-size: 8px
 }
 

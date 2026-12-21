@@ -360,12 +360,6 @@ function setProxyPanel(open, focusPanel = false) {
   }
 }
 
-function resetPetNeedClockAndSave() {
-  resetProxyNeedClock();
-  renderProxy();
-  saveProxyState();
-}
-
 function setTemporaryPetMood(className, duration = 1200) {
   proxy.classList.add(className);
   const oldTimer = proxyTimeouts.get(className);
@@ -430,7 +424,6 @@ function petProxy(soundType = 'purr') {
   proxyState.affection = boundedPetValue(proxyState.affection + 4, 0);
   proxyState.lastInteractionAt = now;
   resetProxyNeedClockAndSave();
-  proxy.classList.remove('is-curious', 'is-surprised');
   proxy.classList.add('is-happy', 'is-petting');
   setTemporaryPetMood('is-petting', 900);
   setTemporaryPetMood('is-happy', 1400);
@@ -527,6 +520,7 @@ proxyHide.addEventListener('click', () => {
   setProxyPanel(false);
   proxy.classList.add('is-hidden');
   proxyRestore.hidden = false;
+  proxyRestore.focus({ preventScroll: true });
   syncProxyTicker();
 });
 proxyRestore.addEventListener('click', () => {
